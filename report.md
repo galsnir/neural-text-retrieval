@@ -1,7 +1,5 @@
 # Neural Text Retrieval: LLM-Enhanced Query Expansion with Multi-Stage Reranking
 
-**Student ID:** [YOUR_ID_HERE]
-
 ---
 
 ## 1. Model Description and Experimental Setting
